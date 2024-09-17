@@ -1,15 +1,19 @@
 Welcome to the CIEM6302-Advanced-Data-Science-for-Traffic-and-Transportation-Engineering-PrimeVision-G1 wiki!
 
-# CIEM6302 Advanced Data Science for Traffic and Transportation Engineering PrimeVision Group 1
+***
 
-Meetings:
-1. Every Tuesday 13:45-15:30 - Update meeting
-2. Every Friday - Optional meeting
+Last update: 17 September 2024
 
-Main Question: \
+***
+
+## Meetings:
+- Sprint planning meetings: every Tuesday at 13:45
+- Additional update meeting: every Friday
+
+## Research Question: \
 How can time-series forecasting methods be used to predict future parcel volume in warehouses?
 
-Subquestions:
+## Subquestions:
 1. Which time-series forecasting methods can accurately predict the parcel volume?
 2. Which features significantly contribute to the prediction accuracy?
 
