@@ -42,6 +42,7 @@ How can time-series forecasting methods be used to predict future parcel volume 
 ### Agenda
 - Meet with PrimeVision
 - Revise planning
+- Tasks division
 
 ### Meeting Primevision
 - Objective:
@@ -76,7 +77,14 @@ How can time-series forecasting methods be used to predict future parcel volume 
 9. LSTM / deep Neural Network
 10. Analyze results
 
-
+Tasks division
+- Finish step 1 & 2 in class (everyone)
+- Visualize aggregate demand over planning horizon (seasonality) (Mats)
+- Visualize aggregate demand on weekday (Kristian)
+- Visualize aggregate demand on day of the month (Dexin)
+- Visualize per chute demand over planning horizon (in percentages) (Tom)
+- Visualize per chute demand on weekday (in percentages) (Tom)
+- Overview of data quality (Jelmer)
 
 ## Meeting 1 - 10-09-2024 - 15:45-17:00
 
