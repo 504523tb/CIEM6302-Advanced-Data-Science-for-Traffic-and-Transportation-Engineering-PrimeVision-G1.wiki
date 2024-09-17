@@ -1,4 +1,4 @@
-Welcome to the CIEM6302-Advanced-Data-Science-for-Traffic-and-Transportation-Engineering-PrimeVision-G1 wiki!
+## Welcome to the CIEM6302-Advanced-Data-Science-for-Traffic-and-Transportation-Engineering-PrimeVision-G1 wiki!
 
 Last update: 17 September 2024
 
@@ -62,7 +62,7 @@ How can time-series forecasting methods be used to predict future parcel volume 
 - Take time series into account (trends last period)
   - Otherwise we make prediction for every day of the year
 
-Steps:
+### Steps:
 1. Import and load data
 2. Clean data
 3. Visualize data
