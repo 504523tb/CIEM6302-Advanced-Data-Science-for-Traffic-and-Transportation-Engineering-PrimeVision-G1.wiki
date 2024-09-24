@@ -3,7 +3,7 @@
 Last update: 17 September 2024
 
 ## Meetings:
-- Sprint planning meetings: every Tuesday at 13:45
+- Sprint planning meetings: every Tuesday 13:45 at de Bouwplaats
 - Additional update meeting: every Friday
 
 ## Research Question:
@@ -34,6 +34,60 @@ How can time-series forecasting methods be used to predict future parcel volume 
 5. Add extra features
 
 ![Adv  Data - Groffe Planning](https://github.com/user-attachments/assets/13ff0390-8764-4d36-8ed0-210bb4971a5c)
+
+## Meeting 3 - 24-09-2024 - 13:45-15:30
+
+### Agenda
+- Progress tasks last week
+- Conclusions visualization
+- Progress sprint planning (week 3 & 4)
+- Planning coming week
+
+### Progress tasks last week
+
+Tasks finished
+- Finish step 1 & 2 in class (everyone)
+- Visualize aggregate demand over planning horizon (seasonality) (Mats)
+- Visualize aggregate demand on day of the month (Dexin)
+- Visualize per chute demand over planning horizon (in percentages) (Tom)
+- Visualize per chute demand on weekday (in percentages) (Tom)
+- Overview of data quality (Jelmer)
+- Visualize aggregate demand on weekday (Kristian)
+
+### Conclusions visualization
+- global pattern (aggregate)
+- more in december
+- stable over the year
+- weekly pattern (tuesday, wednesday most busy, saturday way less, sunday the least)
+- cluster based on size of sorting center
+- try to find reason of peaks
+- make boxplot for year, month, day, per sorting center
+- few output belts have a high percentage of output
+- Sine pattern days of the month, needs to be fixed to correct for monthdays in a year, plus in one plot
+
+- Questions: 
+- create seperate neural networks for different sorting centers?
+- Some output belts have less demand in beginning of the year and more at the end of the year in comparison to other belts? The other way around also happens. Is there an explanation for that?
+
+
+### Progress sprint planning (week 3 & 4)
+
+1. Import and load data - finished
+2. Clean data - finished
+3. Visualize data - boxplots and decide which are interesting
+4. Remove outliers - investigate with PrimeVision
+5. Add extra features - day, month, weekday added (experiment later on with seasonality, festives)
+
+### Planning coming week
+- Make boxplots (year, month, weekday, sorting center) (Jelmer)
+- Create main file for visualizations (Tom)
+   - Aggregate planning horizon (Mats)
+   - boxplots (Jelmer)
+   - Day of month (Sun)
+   - Chute outliers (Tom)
+- Create Artificial Neural Network as baseline (Mats)
+- Investigate ARIMA (Tom)
+- Investigate Recurrent Neural Network (LSTM) (Sun, Jelmer, Kristian)
 
 
 
