@@ -35,7 +35,7 @@ How can time-series forecasting methods be used to predict future parcel volume 
 
 ![Adv  Data - Groffe Planning](https://github.com/user-attachments/assets/13ff0390-8764-4d36-8ed0-210bb4971a5c)
 
-## Meeting 4 - 01-10-2024 - 13:45-15:00
+## Meeting 4 - 01-10-2024 - 13:45-16:00
 
 ### Agenda
 - Progress tasks last week
@@ -67,28 +67,43 @@ Tasks finished
 5. Add extra features - day, month, weekday added (experiment later on with seasonality, festives)
 
 
-
 ### Updates
 - Answer mail Nicolas + schedule meeting
 - create seperate neural networks for different sorting centers? yes!
 
 ### Meeting PrimeVision
 - Some output belts have less demand in beginning of the year and more at the end of the year in comparison to other belts? The other way around also happens. Is there an explanation for that?
+   - Not all chutes are opened always -> just assume that chute is always used for some region
+   - Send email for extra clarification
 - What is the final model that they want to have?
    - Input: last days, last year (data we have)? For what period do you want the forecast?
+        - Directly into the future
+        - Check how much historical data is needed for good prediction (the less, the better)
    - Output: Predictions two weeks for all output belts and all sorting centers?
+        - Try for all output belts and otherwise only for all sorting centers
 - What to do with outliers? When are they outliers?
-
-
+  - Check on performance
 
 
 ### Discussion methods
 - Multiple regression instead of linear regression (compare which variables have most influence)
+    - Weekday most performance
+    - Week and month are similar -> remove month
 
 
 ### Sprint planning coming weeks (week 5 & 6)
 
 ### Planning coming week
+- Visualizations
+- Baseline models
+   - Linear/multiple regression
+   - ARIMA (time series)
+- Neural networks
+   - Artificial Neural Network
+   - Recurrent Neural Network
+- Story telling
+- Presentation midterm
+
 
 
 
