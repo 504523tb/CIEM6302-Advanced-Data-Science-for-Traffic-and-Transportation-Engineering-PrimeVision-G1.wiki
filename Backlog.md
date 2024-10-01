@@ -1,6 +1,6 @@
 ## Welcome to the CIEM6302-Advanced-Data-Science-for-Traffic-and-Transportation-Engineering-PrimeVision-G1 wiki!
 
-Last update: 17 September 2024
+Last update: 01 October 2024
 
 ## Meetings:
 - Sprint planning meetings: every Tuesday 13:45 at de Bouwplaats
@@ -40,8 +40,8 @@ How can time-series forecasting methods be used to predict future parcel volume 
 ### Agenda
 - Progress tasks last week
 - Sprint retrospective
-- Updates
 - Meeting PrimeVision
+- Meeting Nicolas
 - Discussion methods
 - Sprint planning coming weeks (week 5 & 6)
 - Planning coming week
@@ -49,15 +49,15 @@ How can time-series forecasting methods be used to predict future parcel volume 
 ### Progress tasks last week
 
 Tasks finished
-- Make boxplots (year, month, weekday, sorting center) (Jelmer)
-- Create main file for visualizations (Tom)
-   - Aggregate planning horizon (Mats)
-   - boxplots (Jelmer)
-   - Day of month (Sun)
-   - Chute outliers (Tom)
-- Create Artificial Neural Network as baseline (Mats)
-- Investigate ARIMA (Tom)
-- Investigate Recurrent Neural Network (LSTM) (Sun, Jelmer, Kristian)
+- Make boxplots (year, month, weekday, sorting center) (Jelmer) - Adjust to small plots
+- Create main file for visualizations (Tom) - Done
+   - Aggregate planning horizon (Mats) - Add and adjust for VANTAA
+   - boxplots (Jelmer) - Add and adjust for VANTAA
+   - Day of month (Sun) - Adjust for VANTAA
+   - Chute outliers (Tom) - Adjust for less chutes (no focus)
+- Create Artificial Neural Network as baseline (Mats) - Adjust splitting train and test
+- Investigate ARIMA (Tom) - Continue
+- Investigate Recurrent Neural Network (LSTM) (Sun, Jelmer, Kristian) - Continue
 
 ### Sprint retrospective
 1. Import and load data - finished
@@ -66,10 +66,7 @@ Tasks finished
 4. Remove outliers - investigate with PrimeVision
 5. Add extra features - day, month, weekday added (experiment later on with seasonality, festives)
 
-
-### Updates
-- Answer mail Nicolas + schedule meeting
-- create seperate neural networks for different sorting centers? yes!
+Notes: some unclarities in data & goal led to delay -> Improvement: ask questions directly and make choices early
 
 ### Meeting PrimeVision
 - Some output belts have less demand in beginning of the year and more at the end of the year in comparison to other belts? The other way around also happens. Is there an explanation for that?
@@ -84,29 +81,52 @@ Tasks finished
 - What to do with outliers? When are they outliers?
   - Check on performance
 
+### Meeting Nicolas (TA)
+- Answer mail Nicolas + schedule meeting
+- Outliers
+   - Check whether there is time-trend
+   - Correlation
+   - Better to overshoot or undershoot?
+- Date
+   - Use sine and cosine to connect day 7 to day 1
+   - Add day of the year
+   - Output belt should be a feature
+- Testing
+   - Use previous months to predict this month
 
 ### Discussion methods
 - Multiple regression instead of linear regression (compare which variables have most influence)
     - Weekday most performance
     - Week and month are similar -> remove month
 
+# Presentation
+- Explain problem
+- Explain data
+- Visualization
+- Methods
+- Next steps
 
 ### Sprint planning coming weeks (week 5 & 6)
+- Finish visualization + outlier analysis
+- Predict correlations using linear regression
+- Finish model engineering
+    - ARIMA
+    - ANN
+    - RNN
+    - LSTM
+- Split train, test and validation set
+- Choose best model
+
 
 ### Planning coming week
-- Visualizations
-- Baseline models
-   - Linear/multiple regression
-   - ARIMA (time series)
-- Neural networks
-   - Artificial Neural Network
-   - Recurrent Neural Network
-- Story telling
-- Presentation midterm
-
-
-
-
+- Include boxplots and plots (Everyone)
+- Check outliers (Jelmer)
+- Multi-regression uitwerken (Kristian)
+- Cosine + sine + day of the year (Kristian)
+- LSTM (Sun)
+- RNN (Mats)
+- ARIMA (Tom)
+- Storyline + presentation (Jelmer)
 
 ## Meeting 3 - 24-09-2024 - 13:45-15:30
 
@@ -197,7 +217,6 @@ Tasks finished
 4. Remove outliers + add extra features
 5. Advanced data analysis
    - Predict correlations using linear regression
-   - Cluster analysis
 6. Split train, test and validation set
 7. Normalize data
 8. Simple Neural Network
