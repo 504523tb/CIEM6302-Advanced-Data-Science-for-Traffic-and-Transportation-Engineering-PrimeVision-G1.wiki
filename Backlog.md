@@ -35,6 +35,64 @@ How can time-series forecasting methods be used to predict future parcel volume 
 
 ![Adv  Data - Groffe Planning](https://github.com/user-attachments/assets/13ff0390-8764-4d36-8ed0-210bb4971a5c)
 
+## Meeting 4 - 01-10-2024 - 13:45-15:00
+
+### Agenda
+- Progress tasks last week
+- Sprint retrospective
+- Updates
+- Meeting PrimeVision
+- Discussion methods
+- Sprint planning coming weeks (week 5 & 6)
+- Planning coming week
+
+### Progress tasks last week
+
+Tasks finished
+- Make boxplots (year, month, weekday, sorting center) (Jelmer)
+- Create main file for visualizations (Tom)
+   - Aggregate planning horizon (Mats)
+   - boxplots (Jelmer)
+   - Day of month (Sun)
+   - Chute outliers (Tom)
+- Create Artificial Neural Network as baseline (Mats)
+- Investigate ARIMA (Tom)
+- Investigate Recurrent Neural Network (LSTM) (Sun, Jelmer, Kristian)
+
+### Sprint retrospective
+1. Import and load data - finished
+2. Clean data - finished
+3. Visualize data - boxplots and decide which are interesting
+4. Remove outliers - investigate with PrimeVision
+5. Add extra features - day, month, weekday added (experiment later on with seasonality, festives)
+
+
+
+### Updates
+- Answer mail Nicolas + schedule meeting
+- create seperate neural networks for different sorting centers? yes!
+
+### Meeting PrimeVision
+- Some output belts have less demand in beginning of the year and more at the end of the year in comparison to other belts? The other way around also happens. Is there an explanation for that?
+- What is the final model that they want to have?
+   - Input: last days, last year (data we have)? For what period do you want the forecast?
+   - Output: Predictions two weeks for all output belts and all sorting centers?
+- What to do with outliers? When are they outliers?
+
+
+
+
+### Discussion methods
+- Multiple regression instead of linear regression (compare which variables have most influence)
+
+
+### Sprint planning coming weeks (week 5 & 6)
+
+### Planning coming week
+
+
+
+
 ## Meeting 3 - 24-09-2024 - 13:45-15:30
 
 ### Agenda
