@@ -35,6 +35,67 @@ How can time-series forecasting methods be used to predict future parcel volume 
 
 ![Adv  Data - Groffe Planning](https://github.com/user-attachments/assets/13ff0390-8764-4d36-8ed0-210bb4971a5c)
 
+## Meeting 5 - 08-10-2024 - 14:00-16:00
+
+### Agenda
+- Progress tasks last week
+- Sprint planning
+- Discussion methods
+- Planning coming week
+
+### Progress tasks last week
+
+Tasks finished
+- Include boxplots and plots (Everyone) - Tom will align everything
+- Check outliers (Jelmer) - Later
+- Multi-regression uitwerken (Kristian) - Small adjustment needed
+- Cosine + sine + day of the year (Kristian) - Done
+- LSTM (Sun) - Needs further explanation
+- RNN (Mats) - Needs further explanation
+- ARIMA (Tom) - First results
+- Storyline + presentation (Jelmer) - Storyline later
+
+### Sprint planning
+- Finish visualization + outlier analysis
+    - Tom will finish visualization this week
+    - Finish outlier analysis after finishing models
+- Predict correlations using linear regression
+- Finish model engineering
+    - ARIMA
+    - ANN
+    - LSTM
+- Split train, test and validation set
+    - Train: January-October
+    - Test: 2 weeks
+- Choose best model
+
+### Discussion methods
+- Include RMSE and MAE
+
+### Planning coming week
+- ARIMA (Tom)
+- Visualisations and code align (Tom)
+- Linear regression uitwerken (Kristian)
+- LSTM (Sun & Jelmer)
+- RNN (Mats)
+
+
+## Midterm PrimeVision - 08-10-2024 - 10:00-11:00
+- Feature embedding might be overkill (when only considering day, week, month)
+- Embedding with (trained) PCA
+- No bildirectional LSTM, since you are predicting the future
+- Why mix LSTM with transformer? Attention is already included in LSTM, delve into that or discard it
+- ARIMA: try to see how the results the accuracy falls of when predicting further ahead
+- Take a look at smaller sections (for example look at individual months, bundle extremes (high outliers or low outliers)
+- Mean absolute error and Mean Squared error data
+- Feature importance for the model
+   - Feature weight
+   - Lean split
+- Absolute error over time
+- Variance actuals vs predictions
+- Report running time
+
+
 ## Meeting 4 - 01-10-2024 - 13:45-16:00
 
 ### Agenda
@@ -112,7 +173,6 @@ Notes: some unclarities in data & goal led to delay -> Improvement: ask question
 - Finish model engineering
     - ARIMA
     - ANN
-    - RNN
     - LSTM
 - Split train, test and validation set
 - Choose best model
