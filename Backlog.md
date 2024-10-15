@@ -81,8 +81,8 @@ Tasks update
 - Choose best model
     - Continue on different models
     - Evaluate on 
-       - KPIs (RMSE & MAE)
-       - Running time
+       - KPIs (RMSE & MAE) - absolute value and square per day per output belt, normalization (square root, number of observations) over all data
+       - Running time (Google Colab, same computer)
        - Interpretability
 
 ### Questions Nicolas
@@ -100,8 +100,17 @@ Tasks update
     - I think we predict on 2 weeks simultaneously
 
 - Correlations (cross-correlations)
+    - Don't look at cross-correlations
+    - Look at correlation with day before
+- Linear regression
+    - 6 lags days
+    - Different models (RF, Linear)
+    - One-hot encoding sorting center & output_belt
+    - Sine, cosine (date in time)
+- Check if there is relation between # output belt & number of events
 - RMSE & MAE
-- Features ARIMA
+- Add comments
+
 
 ### Discussion methods
 - RNN is replaced by LSTM (Mats)
