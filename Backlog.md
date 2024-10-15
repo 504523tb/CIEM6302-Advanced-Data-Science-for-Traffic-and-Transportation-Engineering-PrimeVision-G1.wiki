@@ -82,6 +82,7 @@ Tasks update
     - Continue on different models
     - Evaluate on 
        - KPIs (RMSE & MAE) - absolute value and square per day per output belt, normalization (square root, number of observations) over all data
+               - MSE and Variance SE over each day of the planning horizon
        - Running time (Google Colab, same computer)
        - Interpretability
 
