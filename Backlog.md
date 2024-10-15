@@ -35,6 +35,112 @@ How can time-series forecasting methods be used to predict future parcel volume 
 
 ![Adv  Data - Groffe Planning](https://github.com/user-attachments/assets/13ff0390-8764-4d36-8ed0-210bb4971a5c)
 
+## Meeting 6 - 08-10-2024 - 13:45-16:00
+
+### Agenda
+- Progress tasks last week
+- Sprint planning
+- Questions Nicolas
+- Discussion methods
+- Planning coming week
+
+### Progress tasks last week
+
+Tasks update
+- ARIMA (Tom)
+- Visualisations and code align (Tom)
+    - Standardized
+- Linear regression uitwerken (Kristian)
+    - Experiment with different lags
+    - Polynomial regression
+    - Multi-linear regression not possible for time-series
+    - Day of the week as extra feature
+- LSTM (Sun & Jelmer)
+    - Aggregated prediction at the moment
+    - 3 minutes training time per output belt
+    - Lag of meaningfull features
+    - Wave deconstruction (can be limited)
+    - Gru instead of LSTM
+- RNN (Mats)
+    - LSTM instead of RNN
+    - 365x150 dataset gives good average results but not daily
+
+### Sprint retrospective
+- Finish visualization + outlier analysis
+    - Visualization + outlier analysis is finished
+- Predict correlations using linear regression
+    - Single correlations calculated, quite low
+    - Cross correlations need to be calculated (ask Nicolas)
+- Finish model engineering
+    - ARIMA finished
+    - ANN not finished yet
+    - LSTM not finished yet
+- Split train, test and validation set
+    - Train: January-October
+    - Test: 2 weeks
+- Choose best model
+    - Continue on different models
+    - Evaluate on 
+       - KPIs (RMSE & MAE)
+       - Running time
+       - Interpretability
+
+### Questions Nicolas
+- Can you guys do manual feature engineering?
+    - I liked the idea of rural vs the capital
+    - One hot encoding for the locations (feature)
+- Do you guys have the timing for training the models?
+    - Add running time of the training (repeatable part or pre-repeatable part?)
+- How are you handling predictions?
+    - Predicting per output belt for time horizon of two weeks
+- Focus is on predicting two weeks ahead
+    - How are you handling this?
+    - A simple approach could be to predict the first day, and then use the prediction of that day to predict the following day. Repeat until 14 days are finished
+    - I think most of you are using the true data to predict the next day, ignoring that you wouldn’t have it
+    - I think we predict on 2 weeks simultaneously
+
+- Correlations (cross-correlations)
+- RMSE & MAE
+- Features ARIMA
+
+### Discussion methods
+- RNN is replaced by LSTM (Mats)
+    - 365 x 150 dataset
+- LSTM and Gru both considered (Jelmer & Sun)
+    - currently aggregate level
+    - separate outliers from normal model to prevent underfit
+- Linear regression (Kristian)
+    - Day of the week as extra feature
+
+### Sprint planning (week 7 & 8)
+- Work out storyline
+- Finish model engineering
+- Compare model performances
+- Create standard input & output
+
+### Planning coming week
+- Storyline (Tom)
+    - Correlations
+    - Restructuring
+    - Outlier analysis
+    - Capital / rural analysis (include map)
+- Linear regression (Kristian)
+    - different features / lags
+- ARIMA (Tom)
+    - add to main
+- CEEMDAN
+    - parallel computing (Sun)
+    - explanation (Jelmer & Sun)
+    - comparisons Gru vs LSTM (Jelmer)
+- Neural Network (Mats)
+    - feature engineering
+    - explanation
+- Dashboard forecast (Tom)
+    - Standardize input + output
+    - Make accessible for forecast
+
+
+
 ## Meeting 5 - 08-10-2024 - 14:00-16:00
 
 ### Agenda
