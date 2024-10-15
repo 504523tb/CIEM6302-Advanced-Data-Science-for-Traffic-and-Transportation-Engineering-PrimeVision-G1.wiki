@@ -110,6 +110,8 @@ Tasks update
 - Check if there is relation between # output belt & number of events
 - RMSE & MAE
 - Add comments
+- Assymmetric loss function
+    - The key to addressing your problem is to use an asymmetric loss function that penalizes overpredictions more heavily than underestimations. 
 
 
 ### Discussion methods
