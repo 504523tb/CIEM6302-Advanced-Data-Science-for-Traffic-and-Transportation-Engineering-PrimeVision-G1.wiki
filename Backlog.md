@@ -1,6 +1,6 @@
 ## Welcome to the CIEM6302-Advanced-Data-Science-for-Traffic-and-Transportation-Engineering-PrimeVision-G1 wiki!
 
-Last update: 01 October 2024
+Last update: 22 October 2024
 
 ## Meetings:
 - Sprint planning meetings: every Tuesday 13:45 at de Bouwplaats
@@ -26,16 +26,87 @@ How can time-series forecasting methods be used to predict future parcel volume 
 5. Development environment: VS Code, JupyterLab
 6. Documentation: Github Wiki
 
-### Backlog sprint 1 (week 3 & 4):
-1. Import and load data
-2. Clean data
-3. Visualize data
-4. Remove outliers
-5. Add extra features
+### Backlog Sprint 2(week 7 & 8)
+- Work out storyline
+- Finish model engineering
+- Compare model performances
+- Create standard input & output
 
 ![Adv  Data - Groffe Planning](https://github.com/user-attachments/assets/13ff0390-8764-4d36-8ed0-210bb4971a5c)
 
-## Meeting 6 - 08-10-2024 - 13:45-16:00
+## Meeting 7 - 22-10-2024 - 13:45-16:00
+
+### Agenda
+- Progress tasks last week
+- Sprint planning
+- Questions Nicolas
+- Discussion methods
+- Planning coming week
+
+### Progress tasks last week
+
+Tasks update
+- Storyline (Tom)
+    - Correlations - finished
+    - Restructuring - finished
+    - Outlier analysis - finished
+    - Capital / rural analysis (include map) - finished
+- Linear regression (Kristian)
+    - different features / lags - add some text, finished, can be included in main notebook
+- ARIMA (Tom)
+    - add to main - included to main notebook, some bugs
+- CEEMDAN
+    - parallel computing (Sun) - tried, but doesn't work that well
+    - explanation (Jelmer & Sun) - wave decomposition, bad results for all output belts
+    - comparisons Gru vs LSTM (Jelmer) - Gru decomposition aggregate results
+    - results, but not dashboard
+- Neural Network (Mats)
+    - two files - extra model for rural, currently merging those files
+    - feature engineering - tried cosine, sine weekdays, but embeddings work better
+    - explanation - currently working on it
+- Dashboard forecast (Tom)
+    - Standardize input + output - structure created
+    - Make accessible for forecast - working for ARIMA, can be extended to different models
+
+### Sprint planning
+- Work out storyline - include research questions, conclusion (pro and cons)
+- Finish model engineering - finished, add to main notebook, align with preparation
+- Compare model performances - Align models with same measures
+- Create standard input & output - Created for ARIMA, need to align for other models
+
+### Questions Nicolas
+
+
+### Discussion methods
+- Include comparison capital vs rural (one hot encoding)
+- Report running time
+- RMSE, VSE, MAE
+- Add comments
+- Assymmetric loss function
+    - The key to addressing your problem is to use an asymmetric loss function that penalizes overpredictions more heavily than underestimations.
+    - Mats will look into that
+
+
+### Sprint planning (week 7 & 8)
+- Work out storyline
+- Finish model engineering
+- Compare model performances
+- Create standard input & output
+
+### Planning coming week
+- Work out storyline - include research questions, conclusion (pro and cons) (Jelmer)
+- Finish Gantt chart (Jelmer)
+- Store running time (Everyone)
+- Add models to main notebook (Everyone)
+- Align with preparation (Tom)
+- Create standard input & output - Created for ARIMA, need to align for other models (Tom)
+- Compare model performances - Align models with same measures (Tom)
+- Compare model performances - Running (Mats)
+- Look into assymetric loss function (Mats)
+- Notebook finished before end of the weekend! (Everyone)
+
+
+## Meeting 6 - 15-10-2024 - 13:45-17:00
 
 ### Agenda
 - Progress tasks last week
