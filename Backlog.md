@@ -99,6 +99,7 @@ Tasks update
 - Store running time (Everyone)
 - Add models to main notebook (Everyone)
 - Add comments (Everyone)
+- Add plots for three different outputs belts (Everyone)
 - Align with preparation (Tom)
 - Create standard input & output - Created for ARIMA, need to align for other models (Tom)
 - Compare model performances - Align models with same measures (Tom)
