@@ -94,10 +94,11 @@ Tasks update
 - Create standard input & output
 
 ### Planning coming week
-- Work out storyline - include research questions, conclusion (pro and cons) (Jelmer)
+- Work out storyline - work out introduction, research questions (Kristian), conclusion (pro and cons) (Jelmer)
 - Finish Gantt chart (Jelmer)
 - Store running time (Everyone)
 - Add models to main notebook (Everyone)
+- Add comments (Everyone)
 - Align with preparation (Tom)
 - Create standard input & output - Created for ARIMA, need to align for other models (Tom)
 - Compare model performances - Align models with same measures (Tom)
