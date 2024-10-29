@@ -42,6 +42,10 @@ How can time-series forecasting methods be used to predict future parcel volume 
 - Finish model engineering - finished
 - Compare model performances - results collected, still needs to be commented
 - Create standard input & output - finished
+### New tasks
+- Hand in notebook
+- Prepare slides for the presentation
+
 
 
 ## Meeting 7 - 22-10-2024 - 13:45-16:00
