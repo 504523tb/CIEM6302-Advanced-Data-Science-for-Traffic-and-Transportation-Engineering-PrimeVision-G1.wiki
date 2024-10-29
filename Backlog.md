@@ -11,7 +11,7 @@ How can time-series forecasting methods be used to predict future parcel volume 
 
 ## Subquestions:
 1. Which time-series forecasting methods can accurately predict the parcel volume?
-2. Which features significantly contribute to the prediction accuracy?
+2. How is the data structured and which features can be added?
 
 ## Data
 - (Anonymized) parcel volume data with size (width, height, length), weight, destination (country, ZIP), and parcel product (SLA) over time. If possible, we will add anonymized shipping parties.
@@ -33,6 +33,16 @@ How can time-series forecasting methods be used to predict future parcel volume 
 - Create standard input & output
 
 ![Adv  Data - Groffe Planning](https://github.com/user-attachments/assets/13ff0390-8764-4d36-8ed0-210bb4971a5c)
+## Update 29-10-2024
+### Progress tasks last week
+- Work out storyline - include research questions, conclusion (pro and cons)
+    - Introduction - finished
+    - Research question - finished
+    - Conclusion - in progress
+- Finish model engineering - finished
+- Compare model performances - results collected, still needs to be commented
+- Create standard input & output - finished
+
 
 ## Meeting 7 - 22-10-2024 - 13:45-16:00
 
