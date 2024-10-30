@@ -9,8 +9,8 @@ Last update: 30 October 2024
 How can time-series forecasting methods be used to predict future parcel volume in warehouses?
 
 ## Subquestions:
-1.What does the data look like?
-2. What models can potentially yield effective modeling results?
+- What does the data look like?
+-  What models can potentially yield effective modeling results?
 
 ## Data
 - The data consists of date and sorting belt-specific entries yielding a number of events, which represent the amount of packages that is sorted by that chute on that day.
@@ -29,7 +29,7 @@ How can time-series forecasting methods be used to predict future parcel volume 
 - Compare model performances
 - Create standard input & output
 
-![Adv  Data - Groffe Planning](https://github.com/user-attachments/assets/13ff0390-8764-4d36-8ed0-210bb4971a5c)
+[[https://github.com/504523tb/CIEM6302-Advanced-Data-Science-for-Traffic-and-Transportation-Engineering-PrimeVision-G1/blob/main/GantChart_updated.pdf]]
 
 # Update meetings
 
