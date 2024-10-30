@@ -29,7 +29,9 @@ How can time-series forecasting methods be used to predict future parcel volume 
 - Compare model performances
 - Create standard input & output
 
-[[https://github.com/504523tb/CIEM6302-Advanced-Data-Science-for-Traffic-and-Transportation-Engineering-PrimeVision-G1/blob/main/GantChart_updated.pdf]]
+[[https://github.com/504523tb/CIEM6302-Advanced-Data-Science-for-Traffic-and-Transportation-Engineering-PrimeVision-G1/blob/main/GantChart_updated1/1730303330024-72faacd7-fbf9-4705-b6cc-9d23ecfa24ec_1.jpg]]
+[[https://github.com/504523tb/CIEM6302-Advanced-Data-Science-for-Traffic-and-Transportation-Engineering-PrimeVision-G1/blob/main/GantChart_updated/1730303330183-115241d8-31ff-4ccc-8f92-ebdd8d82a282_1.jpg]]
+[[https://github.com/504523tb/CIEM6302-Advanced-Data-Science-for-Traffic-and-Transportation-Engineering-PrimeVision-G1/blob/main/GantChart_updated/1730303330183-115241d8-31ff-4ccc-8f92-ebdd8d82a282_2.jpg]]
 
 # Update meetings
 
