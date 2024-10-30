@@ -9,13 +9,12 @@ Last update: 30 October 2024
 How can time-series forecasting methods be used to predict future parcel volume in warehouses?
 
 ## Subquestions:
-1. Which time-series forecasting methods can accurately predict the parcel volume?
-2. How is the data structured and which features can be added?
+1.What does the data look like?
+2. What models can potentially yield effective modeling results?
 
 ## Data
-- (Anonymized) parcel volume data with size (width, height, length), weight, destination (country, ZIP), and parcel product (SLA) over time. If possible, we will add anonymized shipping parties.
-- Timestamps for previously announced parcels and the time they physically arrived at a facility (Site ID and Site ZIP). 
-- Sorting Results at the moment parcels arrive at a physical facility (chute and working shift).
+- The data consists of date and sorting belt-specific entries yielding a number of events, which represent the amount of packages that is sorted by that chute on that day.
+- More features are added by deriving from the sorting date and the volume in the previous day (so-called lag features). 
 
 ## Tech stack
 1. Operating systems: Windows
