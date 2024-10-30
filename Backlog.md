@@ -25,7 +25,7 @@ How can time-series forecasting methods be used to predict future parcel volume 
 5. Development environment: VS Code, JupyterLab
 6. Documentation: Github Wiki
 
-### Backlog Sprint 4 (week 7 & 8)
+### Backlog Sprint week 7 & 8
 - Work out storyline
 - Finish model engineering
 - Compare model performances
