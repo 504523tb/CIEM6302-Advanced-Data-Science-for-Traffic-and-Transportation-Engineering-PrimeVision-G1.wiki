@@ -20,10 +20,9 @@ How can time-series forecasting methods be used to predict future parcel volume 
 ## Tech stack
 1. Operating systems: Windows
 2. Server-Side Programming: Python
-3. Cloud platform: AWS
-4. Version control: Github
-5. Development environment: VS Code, JupyterLab
-6. Documentation: Github Wiki
+3. Version control: Github
+4. Development environment: VS Code, JupyterLab
+5. Documentation: Github Wiki
 
 ### Backlog Sprint week 7 & 8
 - Work out storyline
