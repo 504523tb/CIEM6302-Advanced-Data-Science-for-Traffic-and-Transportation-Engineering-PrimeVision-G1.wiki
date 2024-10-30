@@ -2,7 +2,7 @@
 
 Last update: 30 October 2024
 
-## Meeting:
+## Weekly meetings:
 - Every Tuesday 13:45 at de Bouwplaats
 
 ## Research Question:
@@ -32,6 +32,9 @@ How can time-series forecasting methods be used to predict future parcel volume 
 - Create standard input & output
 
 ![Adv  Data - Groffe Planning](https://github.com/user-attachments/assets/13ff0390-8764-4d36-8ed0-210bb4971a5c)
+
+# Update meetings
+
 ## Update 29-10-2024
 ### Progress tasks last week
 - Work out storyline - include research questions, conclusion (pro and cons)
