@@ -1,10 +1,9 @@
 ## Welcome to the CIEM6302-Advanced-Data-Science-for-Traffic-and-Transportation-Engineering-PrimeVision-G1 wiki!
 
-Last update: 22 October 2024
+Last update: 30 October 2024
 
-## Meetings:
-- Sprint planning meetings: every Tuesday 13:45 at de Bouwplaats
-- Additional update meeting: every Friday
+## Meeting:
+- Every Tuesday 13:45 at de Bouwplaats
 
 ## Research Question:
 How can time-series forecasting methods be used to predict future parcel volume in warehouses?
@@ -87,9 +86,6 @@ Tasks update
 - Finish model engineering - finished, add to main notebook, align with preparation
 - Compare model performances - Align models with same measures
 - Create standard input & output - Created for ARIMA, need to align for other models
-
-### Questions Nicolas
-
 
 ### Discussion methods
 - Include comparison capital vs rural (one hot encoding)
